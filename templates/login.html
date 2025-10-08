@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | MANGO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header class="encabezado-principal">
+        <div class="encabezado-logo">
+            <a href="{{ url_for('index') }}">MANGO</a>
+        </div>
+        <nav class="navegacion-principal">
+            <ul>
+                <li><a href="{{url_for('index')}}">Inicio</a></li>
+                <li><a href="{{url_for('productos')}}">Productos</a></li>
+                <li><a href="{{url_for('novedades')}}">Novedades</a></li>
+                <li><a href="{{url_for('contacto')}}">Contacto</a></li>
+                <li><a href="{{url_for('login')}}"style="color:#000; font-weight:700;">Iniciar Sesion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de login -->
+    <main class="contenido-principal">
+        <section class="hero-seccion">
+            <h1>Inicia sesión</h1>
+            <p>Accede a tu cuenta para gestionar tus pedidos y disfrutar de beneficios exclusivos.</p>
+        </section>
+
+        <section class="formulario-contacto">
+            <form action="/login" method="POST" class="form-contacto">
+                <div class="grupo-form">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                </div>
+
+                <div class="grupo-form">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" placeholder="Tu contraseña" required>
+                </div>
+
+                <button type="submit" class="btn-comprar">Iniciar sesión</button>
+
+                <p style="margin-top:1rem;">¿No tienes cuenta? 
+                    <a href="#" style="color:#000; font-weight:600;">Regístrate aquí</a>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-de-pagina">
+        <p>&copy; 2025 MANGO - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

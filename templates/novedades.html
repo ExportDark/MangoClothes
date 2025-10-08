@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novedades | MANGO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header class="encabezado-principal">
+        <div class="encabezado-logo">
+            <a href="/">MANGO</a>
+        </div>
+        <nav class="navegacion-principal">
+            <ul>
+                <li><a href="{{url_for('index')}}">Inicio</a></li>
+                <li><a href="{{url_for('productos')}}">Productos</a></li>
+                <li><a href="{{url_for('novedades')}}"style="color:#000; font-weight:700;">Novedades</a></li>
+                <li><a href="{{url_for('contacto')}}">Contacto</a></li>
+                <li><a href="{{url_for('login')}}">Iniciar Sesion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <main class="contenido-principal">
+        <section class="hero-seccion">
+            <h1>Últimas Novedades</h1>
+            <p>Descubre lo más nuevo en moda y estilo. MANGO trae para ti las tendencias que están marcando la temporada.</p>
+        </section>
+
+        <!-- Sección de novedades -->
+        <section class="productos-destacados">
+            <h2>Nuevas Llegadas</h2>
+
+            <div class="rejilla-productos">
+                <div class="tarjeta-producto">
+                    <img src="{{ url_for('static', filename='img/novedad1.jpg') }}" alt="Blazer beige">
+                    <h3>Blazer Beige Oversized</h3>
+                    <p>Perfecto para esta temporada, combina elegancia y comodidad.</p>
+                    <p class="precio">$1,199 MXN</p>
+                    <a href="#" class="btn-comprar">Ver más</a>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="{{ url_for('static', filename='img/novedad2.jpg') }}" alt="Bolso cuero">
+                    <h3>Bolso de Cuero Marrón</h3>
+                    <p>Un accesorio versátil que completa cualquier outfit.</p>
+                    <p class="precio">$899 MXN</p>
+                    <a href="#" class="btn-comprar">Ver más</a>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="{{ url_for('static', filename='img/novedad3.jpg') }}" alt="Abrigo gris">
+                    <h3>Abrigo Largo Gris</h3>
+                    <p>Ideal para el clima frío, con un estilo minimalista y moderno.</p>
+                    <p class="precio">$1,499 MXN</p>
+                    <a href="#" class="btn-comprar">Ver más</a>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="{{ url_for('static', filename='img/novedad4.jpg') }}" alt="Tenis blancos">
+                    <h3>Tenis Blancos Urbanos</h3>
+                    <p>Comodidad y estilo para tu día a día, con diseño premium.</p>
+                    <p class="precio">$999 MXN</p>
+                    <a href="#" class="btn-comprar">Ver más</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-de-pagina">
+        <p>&copy; 2025 MANGO - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
