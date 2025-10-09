@@ -19,7 +19,7 @@
                 <li><a href="{{url_for('productos')}}"style="color:#000; font-weight:700;">Productos</a></li>
                 <li><a href="{{url_for('novedades')}}">Novedades</a></li>
                 <li><a href="{{url_for('contacto')}}">Contacto</a></li>
-                <li><a href="{{url_for('login')}}">Iniciar Sesion</a></li>
+                <li><a href="{{url_for('index')}}">{{session['email']}}</a></li>
             </ul>
         </nav>
     </header>

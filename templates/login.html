@@ -15,11 +15,7 @@
         </div>
         <nav class="navegacion-principal">
             <ul>
-                <li><a href="{{url_for('index')}}">Inicio</a></li>
-                <li><a href="{{url_for('productos')}}">Productos</a></li>
-                <li><a href="{{url_for('novedades')}}">Novedades</a></li>
-                <li><a href="{{url_for('contacto')}}">Contacto</a></li>
-                <li><a href="{{url_for('login')}}"style="color:#000; font-weight:700;">Iniciar Sesion</a></li>
+            
             </ul>
         </nav>
     </header>
@@ -32,7 +28,7 @@
         </section>
 
         <section class="formulario-contacto">
-            <form action="/login" method="POST" class="form-contacto">
+            <form action="{{ url_for('login') }}" method="POST" class="form-contacto">
                 <div class="grupo-form">
                     <label for="email">Correo electrónico</label>
                     <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
