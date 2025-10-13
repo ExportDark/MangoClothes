@@ -4,8 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MANGO</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+ 
+    <!--<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> -->
     <!-- <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}"> -->
 </head>
 <body>
@@ -16,11 +18,37 @@
         </div>
         <nav class="navegacion-principal">
             <ul>
-                <li><a href="{{url_for('index')}}"style="color:#000; font-weight:700;">Inicio</a></li>
+                <!--<li><a href="{{url_for('index')}}"style="color:#000; font-weight:700;">Inicio</a></li>
                 <li><a href="{{url_for('productos')}}">Productos</a></li>
                 <li><a href="{{url_for('novedades')}}">Novedades</a></li>
                 <li><a href="{{url_for('contacto')}}">Contacto</a></li>
-                <li><a href="{{url_for('index')}}">{{email}}</a></li>
+                <li><a href="{{url_for('index')}}">{{email}}</a></li> -->
+
+                <li><a href="index.html"style="color:#000; font-weight:700;">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="novedades.html">Novedades</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="index.html">{{email}}</a></li>
+                
+                <!--espacio para la sidebar-->
+            <li class="menu-desplegable-contenedor">
+                <a href="#" class="sidebar-activador">
+                    <i class="fas fa-bars"></i> 
+                </a>
+
+                <div class="menu-desplegable-bolita">
+                    <h4>Opciones Rápidas</h4>
+                    <ul>
+                        <li><a href="{{ url_for('carrito') }}">Mi Carrito</a></li>
+                        <li><a href="{{ url_for('perfil') }}">Mi Perfil</a></li>
+                        <li><a href="{{ url_for('ayuda') }}">Ayuda</a></li>
+                        <li><a href="{{ url_for('sesion') }}">sesion</a></li>
+                        <li><a href="{{ url_for('gustos') }}">gustos</a></li>
+                        <li><a href="{{ url_for('amigos') }}">amigos</a></li>
+                    </ul>
+                </div>
+            </li>
+                <!--fin espacio sidebar-->
             </ul>
         </nav>
     </header>
